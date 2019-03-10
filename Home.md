@@ -1,0 +1,1 @@
+Neste projeto estão disponíveis os dados que foram analisados no estudo, com o intuito de identificar evidências da influência dos code smells God Class e Long Method em uma release dos projetos de software Apache Tomcat e Eclipse JDT Core.
